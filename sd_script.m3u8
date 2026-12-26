@@ -1,4 +1,32 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="临沭综合" group-title="山东地方",临沭综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny0z
+#EXTINF:-1 tvg-name="临沭生活" group-title="山东地方",临沭生活
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny00
+#EXTINF:-1 tvg-name="罗庄影视" group-title="山东地方",罗庄影视
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.luozhuangshoufa.cn&id=dHZsLTE0Ny0xNw
+#EXTINF:-1 tvg-name="河东综合" group-title="山东地方",河东综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE5MS0x
+#EXTINF:-1 tvg-name="河东影视" group-title="山东地方",河东影视
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.lyhedong.com&id=dHZsLTE5MS0y
+#EXTINF:-1 tvg-name="郯城综合" group-title="山东地方",郯城综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.tanchengtv.com&id=dHZsLTgzLTE
+#EXTINF:-1 tvg-name="郯城2套" group-title="山东地方",郯城2套
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.tanchengtv.com&id=dHZsLTgzLTI
+#EXTINF:-1 tvg-name="沂水综合" group-title="山东地方",沂水综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE0NS0x
+#EXTINF:-1 tvg-name="沂水生活" group-title="山东地方",沂水生活
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE0NS0y
+#EXTINF:-1 tvg-name="沂南综合" group-title="山东地方",沂南综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.12345yinanshoufa.cn&id=dHZsLTE3Ny02
+#EXTINF:-1 tvg-name="沂南红色影视" group-title="山东地方",沂南红色影视
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.12345yinanshoufa.cn&id=dHZsLTE3Ny03
+#EXTINF:-1 tvg-name="平邑综合" group-title="山东地方",平邑综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.pyxrmt.com.cn&id=dHZsLTM0NS00
+#EXTINF:-1 tvg-name="莒南综合" group-title="山东地方",莒南综合
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.junanrongmei.cn&id=dHZsLTEwNS00
+#EXTINF:-1 tvg-name="莒南影视" group-title="山东地方",莒南影视
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.junanrongmei.cn&id=dHZsLTEwNS01
 #EXTINF:-1 tvg-name="济铁电视台" group-title="山东地方",济铁电视台
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=jnjapp.jntlj.com&id=dHZsLTMwMy0x
 #EXTINF:-1 tvg-name="崂山TV" group-title="山东地方",崂山TV
@@ -113,34 +141,6 @@ javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.wltvlive.cn&id=dHZsLTI5OS0xMA
 #EXTINF:-1 tvg-name="五莲文旅" group-title="山东地方",五莲文旅
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.wltvlive.cn&id=dHZsLTI5OS0xMg
-#EXTINF:-1 tvg-name="罗庄影视" group-title="山东地方",罗庄影视
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.luozhuangshoufa.cn&id=dHZsLTE0Ny0xNw
-#EXTINF:-1 tvg-name="河东综合" group-title="山东地方",河东综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE5MS0x
-#EXTINF:-1 tvg-name="河东影视" group-title="山东地方",河东影视
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.lyhedong.com&id=dHZsLTE5MS0y
-#EXTINF:-1 tvg-name="郯城综合" group-title="山东地方",郯城综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.tanchengtv.com&id=dHZsLTgzLTE
-#EXTINF:-1 tvg-name="郯城2套" group-title="山东地方",郯城2套
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.tanchengtv.com&id=dHZsLTgzLTI
-#EXTINF:-1 tvg-name="沂水综合" group-title="山东地方",沂水综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE0NS0x
-#EXTINF:-1 tvg-name="沂水生活" group-title="山东地方",沂水生活
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=app.litenews.cn&id=dHZsLTE0NS0y
-#EXTINF:-1 tvg-name="沂南综合" group-title="山东地方",沂南综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.12345yinanshoufa.cn&id=dHZsLTE3Ny02
-#EXTINF:-1 tvg-name="沂南红色影视" group-title="山东地方",沂南红色影视
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.12345yinanshoufa.cn&id=dHZsLTE3Ny03
-#EXTINF:-1 tvg-name="平邑综合" group-title="山东地方",平邑综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.pyxrmt.com.cn&id=dHZsLTM0NS00
-#EXTINF:-1 tvg-name="莒南综合" group-title="山东地方",莒南综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.junanrongmei.cn&id=dHZsLTEwNS00
-#EXTINF:-1 tvg-name="莒南影视" group-title="山东地方",莒南影视
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.junanrongmei.cn&id=dHZsLTEwNS01
-#EXTINF:-1 tvg-name="临沭综合" group-title="山东地方",临沭综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny0z
-#EXTINF:-1 tvg-name="临沭生活" group-title="山东地方",临沭生活
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny00
 #EXTINF:-1 tvg-name="德州新闻综合" group-title="山东地方",德州新闻综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.dztv.tv&id=dHZsLTE3OS0x
 #EXTINF:-1 tvg-name="德州经济生活" group-title="山东地方",德州经济生活
