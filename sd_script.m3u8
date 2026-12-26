@@ -131,8 +131,6 @@ javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.laoshanrongmei.cn&id=dHZsLTI5NS0x
 #EXTINF:-1 tvg-name="乳山综合" group-title="山东地方",乳山综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.rushanrongmei.cn&id=dHZsLTE0My04
-#EXTINF:-1 tvg-name="平原综合" group-title="山东地方",平原综合
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.pyxwapp.com&id=dHZsLTE5LTI
 #EXTINF:-1 tvg-name="牟平综合" group-title="山东地方",牟平综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.mprmt.com&id=dHZsLTI4MS0x
 #EXTINF:-1 tvg-name="黄岛生活" group-title="山东地方",黄岛生活
