@@ -113,8 +113,6 @@ javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.dpsjt.cn&id=dHZsLTE4Ny05
 #EXTINF:-1 tvg-name="东平民声" group-title="山东地方",东平民声
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.dpsjt.cn&id=dHZsLTE4Ny0xMQ
-#EXTINF:-1 tvg-name="临沭生活" group-title="山东地方",临沭生活
-javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny00
 #EXTINF:-1 tvg-name="威海环翠综合" group-title="山东地方",威海环翠综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.whhccm.cn&id=dHZsLTIxMy01
 #EXTINF:-1 tvg-name="汶上综合" group-title="山东地方",汶上综合
