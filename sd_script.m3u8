@@ -3,6 +3,10 @@
 http://ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://testingcf.jsdelivr.net/gh/cicivi/jsyd-iptv/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="山东省级",山东卫视4K
 http://ott.mobaibox.com/PLTV/3/224/3221228933/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视-央广标清" tvg-logo="https://img11.iqilu.com/21/2025/01/06/80d3a87a507f6b699bfa9f619e6f04f9.png" group-title="山东省级",山东卫视-央广标清
+http://satellitepull.cnr.cn/live/wxsdws/playlist.m3u8
+#EXTINF:-1 tvg-name="山东体育休闲-央广" tvg-logo="https://img11.iqilu.com/21/2025/01/06/d0baa8ce29b505099daead83c549e57d.png" group-title="山东省级",山东体育休闲-央广
+http://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://img11.iqilu.com/21/2025/01/06/0dbd5db0c28d0a6d4b8b490cbc760316.png" group-title="山东省级",山东新闻
 https://tstreamlive302.iqilu.com/291/81b88f2da3794a23b62fee87ecab9740/playlist.m3u8
 #EXTINF:-1 tvg-name="齐鲁频道" tvg-logo="https://img11.iqilu.com/21/2025/01/06/5123d4efb8b7523f3d546a75ca2c9a5d.png" group-title="山东省级",齐鲁频道
