@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="临沭综合" group-title="山东地方",临沭综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny0z
+#EXTINF:-1 tvg-name="临沭生活" group-title="山东地方",临沭生活
+javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny00
 #EXTINF:-1 tvg-name="莒南综合" group-title="山东地方",莒南综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.junanrongmei.cn&id=dHZsLTEwNS00
 #EXTINF:-1 tvg-name="莒南影视" group-title="山东地方",莒南影视
