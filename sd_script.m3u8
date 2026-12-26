@@ -1,4 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://img11.iqilu.com/21/2025/01/06/80d3a87a507f6b699bfa9f619e6f04f9.png" group-title="山东省级",山东卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://testingcf.jsdelivr.net/gh/cicivi/jsyd-iptv/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="山东省级",山东卫视4K
+http://ott.mobaibox.com/PLTV/3/224/3221228933/index.m3u8
+#EXTINF:-1 tvg-name="山东新闻" tvg-logo="https://img11.iqilu.com/21/2025/01/06/0dbd5db0c28d0a6d4b8b490cbc760316.png" group-title="山东省级",山东新闻
+https://tstreamlive302.iqilu.com/291/81b88f2da3794a23b62fee87ecab9740/playlist.m3u8
+#EXTINF:-1 tvg-name="齐鲁频道" tvg-logo="https://img11.iqilu.com/21/2025/01/06/5123d4efb8b7523f3d546a75ca2c9a5d.png" group-title="山东省级",齐鲁频道
+https://tstreamlive302.iqilu.com/291/5de861e29cdd4f9589327c8dd783172a/playlist.m3u8
+#EXTINF:-1 tvg-name="体育休闲频道" tvg-logo="https://img11.iqilu.com/21/2025/01/06/d0baa8ce29b505099daead83c549e57d.png" group-title="山东省级",体育休闲频道
+https://tstreamlive302.iqilu.com/291/d9c0aba79a944b41a7f4f1ac422d9808/playlist.m3u8
+#EXTINF:-1 tvg-name="山东生活" tvg-logo="https://img11.iqilu.com/21/2025/01/06/b41bbf8c55cb99601dc3a6733e6fa2b3.png" group-title="山东省级",山东生活
+https://tstreamlive302.iqilu.com/291/6e9efb8f95a543db8246f1cf06ba960b/playlist.m3u8
+#EXTINF:-1 tvg-name="山东综艺" tvg-logo="https://img11.iqilu.com/21/2025/01/06/a185e157006ebbc51baa0d95557d1ce0.png" group-title="山东省级",山东综艺
+https://tstreamlive302.iqilu.com/291/dad8e4743fcf48ed925d01e64868cc7c/playlist.m3u8
+#EXTINF:-1 tvg-name="山东文旅" tvg-logo="https://img11.iqilu.com/21/2025/01/06/8daa1c941d3edf70489c3244e1a1d819.png" group-title="山东省级",山东文旅
+https://tstreamlive302.iqilu.com/291/71637943d1f841c78edd6abfa120bee2/playlist.m3u8
+#EXTINF:-1 tvg-name="山东农科" tvg-logo="https://img11.iqilu.com/21/2025/01/06/45076da3b9c6dfa8d9e836c434a90995.png" group-title="山东省级",山东农科
+https://tstreamlive302.iqilu.com/291/9664dd18b42b4b129a71fbfb68a80e3b/playlist.m3u8
+#EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://img11.iqilu.com/21/2025/01/06/6040df0c9822834a024a1f76e5d9e41b.png" group-title="山东省级",山东少儿
+https://tstreamlive302.iqilu.com/21/990de3c3748848848daf5a96743f9c57/playlist.m3u8
 #EXTINF:-1 tvg-name="临沭综合" group-title="山东地方",临沭综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny0z
 #EXTINF:-1 tvg-name="临沭生活" group-title="山东地方",临沭生活
