@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://img11.iqilu.com/21/2025/01/06/80d3a87a507f6b699bfa9f619e6f04f9.png" group-title="山东省级",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://img11.iqilu.com/21/2025/01/06/80d3a87a507f6b699bfa9f619e6f04f9.png" group-title="山东地方",山东卫视
 http://ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8
-#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://testingcf.jsdelivr.net/gh/cicivi/jsyd-iptv/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="山东省级",山东卫视4K
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://testingcf.jsdelivr.net/gh/cicivi/jsyd-iptv/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="山东地方",山东卫视4K
 http://ott.mobaibox.com/PLTV/3/224/3221228933/index.m3u8
 #EXTINF:-1 tvg-name="临沭综合" group-title="山东地方",临沭综合
 javascript://https://gh-proxy.com/https://raw.githubusercontent.com/huzbin/iptv/main/sd_live.js?host=iapp.sdlsrm.com&id=dHZsLTE2Ny0z
